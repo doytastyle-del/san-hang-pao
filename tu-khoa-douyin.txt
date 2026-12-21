@@ -1,0 +1,38 @@
+# Từ khóa tìm trên Douyin. Mỗi dòng: từ tiếng Trung | nghĩa tiếng Việt
+# Máy săn chỉ tìm phần tiếng Trung, phần nghĩa để anh đọc và hiện trên trang.
+# Video tìm được xếp vào ngành theo đề mục "# --- ... ---" gần nhất phía trên.
+# Thêm chữ 好物 (đồ hay), 神器 (đồ thần thánh), 推荐 (gợi ý mua) để ra video giới thiệu sản phẩm, ít video nấu ăn, giải trí.
+# Dòng bắt đầu bằng # là ghi chú, máy săn bỏ qua.
+
+# --- Gia dụng ---
+家居好物 | đồ gia dụng hay
+厨房好物 | đồ bếp hay
+厨房神器 | dụng cụ bếp tiện lợi
+收纳神器 | đồ sắp xếp, lưu trữ
+清洁神器 | dụng cụ vệ sinh
+懒人神器 | đồ tiện ích cho người lười
+浴室好物 | đồ dùng nhà tắm
+生活好物 | đồ dùng tiện ích
+小家电推荐 | đồ điện gia dụng nhỏ
+空气炸锅推荐 | nồi chiên không dầu
+拖把推荐 | cây lau nhà
+吸尘器推荐 | máy hút bụi
+保温杯推荐 | bình giữ nhiệt
+保鲜盒 | hộp đựng thực phẩm
+置物架 | kệ để đồ
+免打孔挂钩 | móc dán tường
+感应灯 | đèn cảm ứng
+
+# --- Thực phẩm chức năng ---
+保健品推荐 | thực phẩm chức năng
+益生菌推荐 | men vi sinh
+护肝片 | viên bổ gan
+氨糖软骨素 | xương khớp (glucosamine)
+改善睡眠 | cải thiện giấc ngủ
+维生素推荐 | vitamin
+钙片推荐 | viên canxi
+鱼油推荐 | dầu cá
+胶原蛋白 | collagen
+叶黄素 | bổ mắt (lutein)
+控糖 | ổn định đường huyết
+中老年保健品 | bổ cho người trung niên, cao tuổi

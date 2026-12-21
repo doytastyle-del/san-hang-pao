@@ -1,0 +1,33 @@
+# Mỗi dòng 1 từ khóa. Dòng bắt đầu bằng # là ghi chú, máy bỏ qua.
+# Ngành đang săn: GIA DỤNG NHÀ CỬA + THỰC PHẨM CHỨC NĂNG (đổi ngành trong cau-hinh.json -> nganh_quan_tam)
+
+# --- Thực phẩm chức năng ---
+# Luật bắt buộc mọi quảng cáo TPCN phải ghi câu này -> bắt được gần hết ads TPCN
+không phải là thuốc
+thực phẩm bảo vệ sức khỏe
+viên uống
+xương khớp
+bổ gan
+men vi sinh
+tiểu đường
+huyết áp
+mất ngủ
+tăng sức đề kháng
+
+# --- Gia dụng nhà cửa ---
+đồ gia dụng thông minh
+tiện ích nhà bếp
+dụng cụ nhà bếp
+đồ dùng nhà tắm
+kệ để đồ
+máy hút bụi
+cây lau nhà
+nồi chiên không dầu
+bình giữ nhiệt
+hộp đựng thực phẩm
+móc dán tường
+đèn cảm ứng
+
+# --- Câu chữ bán hàng COD (bắt thêm hàng gia dụng đang win) ---
+kiểm tra hàng trước khi thanh toán
+freeship toàn quốc
