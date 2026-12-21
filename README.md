@@ -13,13 +13,16 @@ Mọi thứ chạy trên máy của bạn: không có máy chủ riêng, không 
 
 1. **Máy Mac.**
 2. **Node.js 22.13 trở lên:** tải ở https://nodejs.org (bản LTS).
-3. **PAO**, trình dựng video: https://github.com/doytastyle-del/PAO-app. Cài vào thư mục Ứng dụng (`/Applications/PAO.app`). Máy săn dùng trình duyệt có sẵn trong PAO để lướt, còn Kho video dùng PAO để dựng và xuất video.
+3. **PAO**, trình dựng video: tải `PAO-macos-arm64.zip` ở https://github.com/doytastyle-del/PAO-app/releases/latest (máy Mac chip Apple M1 trở lên), giải nén rồi kéo PAO vào thư mục Ứng dụng (`/Applications/PAO.app`). Lần đầu mở: chuột phải vào PAO › Mở › Mở, vì bản này chưa được Apple chứng nhận. Mã nguồn: https://github.com/doytastyle-del/PAO-app. Máy săn dùng trình duyệt có sẵn trong PAO để lướt, còn Kho video dùng PAO để dựng và xuất video.
 4. **Claude Code** đã đăng nhập bằng gói Claude của bạn (dùng cho Kho video, lọc video, viết bài đăng và từ khóa nước ngoài): https://claude.com/claude-code. Lệnh `claude` phải chạy được trong Terminal.
 5. **yt-dlp** và **ffmpeg** để tải video nhập tay: `brew install yt-dlp ffmpeg`.
 
 ## Cài đặt
 
+Tải về thư mục Tài liệu (Documents), giữ nguyên tên thư mục `san-hang-pao` để PAO tự tìm thấy:
+
 ```sh
+cd ~/Documents
 git clone https://github.com/doytastyle-del/san-hang-pao.git
 cd san-hang-pao
 ```
